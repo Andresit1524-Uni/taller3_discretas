@@ -33,7 +33,7 @@ $
   H(X) & = 0
 $
 
-Cero entropía. Cero información. Ahora con un mensaje donde cada caracter es diferente. La probabilidad ahora es de $1/n$ para cada caracter:
+Cero entropía. Cero información. Ahora con un mensaje donde cada caracter es diferente. La probabilidad ahora es de $1/n$ para cada uno:
 
 $
   H(X) & = - sum_(i = 1)^n 1/n log_2 1/n \
@@ -44,7 +44,7 @@ $
   H(X) & = log_2 n
 $
 
-Ahora obtenemos información directamente proporcional al tamaño del mensaje. Siempre que no haya repetición, la entropía se acota por encima por $log_2 n$. Entonces descubrimos que la entropía es acotada y siempre positiva:
+Ahora obtenemos información directamente proporcional al logaritmo del tamaño del mensaje, siempre que no haya repetición. La entropía está por debajo de $log_2 n$. Entonces descubrimos que la entropía es acotada y siempre positiva:
 
 $
   0 <= H(X) <= log_2 n
