@@ -1,4 +1,5 @@
 import heapq
+from math import inf
 
 
 def dijkstra(
@@ -7,14 +8,14 @@ def dijkstra(
     """
     Calcula la distancia mínima y el camino entre source y target usando el algoritmo de Dijkstra.
 
-    Retorna la distancia total y el camino lista
+    Retorna la distancia total y el camino
     """
 
     if source not in graph or target not in graph:
-        return float("inf"), []
+        return inf, []
 
     # Distancia mínima a cada nodo
-    costs: dict[str, float] = {node: float("inf") for node in graph}
+    costs: dict[str, float] = {node: inf for node in graph}
     # Padre de cada nodo
     backtrack: dict[str, str] = {node: None for node in graph}
     # Lista de nodos visitados
@@ -47,7 +48,7 @@ def dijkstra(
     # Reconstruir el camino desde target hasta source
     camino = []
     actual = target
-    if costs[target] != float("inf"):
+    if costs[target] != inf:
         while actual is not None:
             camino.append(actual)
             actual = backtrack[actual]
