@@ -13,6 +13,6 @@
   "source/simplifying.typ",
   "source/truth_table.typ",
 ) {
-  pagebreak(weak: true)
+  divider()
   include doc
 }
