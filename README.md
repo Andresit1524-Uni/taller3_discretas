@@ -3,7 +3,10 @@ Este es el repositorio para el taller 3 de discretas, con temas sobre teoría de
 
 ## Requerimientos
 1. Python
-2. [Typst](https://typst.app) 0.15 o superior (para compilar la documentación)
+2. Librerías
+   - matplotlib
+   - numpy
+3. [Typst](https://typst.app) 0.15 o superior (para compilar la documentación)
 
 ## Integrantes
 - Hayran Andrés López

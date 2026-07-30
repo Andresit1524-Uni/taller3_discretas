@@ -1,12 +1,10 @@
 #let style(content) = {
-  // Títulos principales
-  show heading.where(level: 1): it => {
-    it.body
-    v(-0.5em)
-    line(length: 100%)
-  }
+  import "@preview/lovelace:0.3.1": *
 
   // Tamaños
+  show heading: set block(above: 1.5em, below: 0.8em)
+  show heading.where(level: 1): set align(center)
+
   show heading.where(level: 1): set text(size: 1.4em)
   show heading.where(level: 2): set text(size: 1.25em)
   show heading.where(level: 3): set text(size: 1.1em)
