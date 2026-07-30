@@ -13,3 +13,7 @@ print("Con las notas dadas, la suma total y el promedio son respectivamente:", M
 #Ahora usaremos las notas [10, 20, 30, 40, 50] y de nuevo, un módulo grande (999999)
 print("Prueba 2:")
 print("Con las notas dadas, la suma total y el promedio son respectivamente:", MPC_basico([10, 20, 30, 40, 50], 999999), "\n")
+
+#Por ultimo usaremos las notas [100, 90, 80, 70, 60] y un módulo grande (1234567)
+print("Prueba 3:")
+print("Con las notas dadas, la suma total y el promedio son respectivamente:", MPC_basico([100, 90, 80, 70, 60], 1234567), "\n")
