@@ -1,4 +1,5 @@
 #import "style.typ": *
+#show: style
 
 #for doc in (
   "source/caesar.typ",
@@ -12,6 +13,6 @@
   "source/simplifying.typ",
   "source/truth_table.typ",
 ) {
-  pagebreak()
+  pagebreak(weak: true)
   include doc
 }

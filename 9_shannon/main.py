@@ -26,9 +26,13 @@ def probability(raw: str) -> dict:
 
     probabilities: dict = {}
     frecuencies: dict = frecuency(raw)
+    total_chars = len(raw)
+
+    if total_chars == 0:
+        return probabilities
 
     for char, f in frecuencies.items():
-        probabilities[char] = 1 / f
+        probabilities[char] = f / total_chars
 
     return probabilities
 
@@ -36,13 +40,17 @@ def probability(raw: str) -> dict:
 def shannon_entropy(raw: str) -> float:
     """Calcula la entropía de Shannon de un texto"""
 
-    sum: float = 0
+    if not raw:
+        return 0.0
+
+    entropy_sum: float = 0.0
     p: dict = probability(raw)
 
     for p_i in p.values():
-        sum += p_i * log2(p_i)
+        if p_i > 0:
+            entropy_sum -= p_i * log2(p_i)
 
-    return sum
+    return entropy_sum
 
 
 def compare_messages(msg1, msg2) -> int:
@@ -57,7 +65,7 @@ def compare_messages(msg1, msg2) -> int:
     h2 = shannon_entropy(msg2)
 
     # Comparación y retorno
-    if h1 == h2:
+    if abs(h1 - h2) < 1e-9:
         return 0
 
     return 1 if h1 > h2 else -1
